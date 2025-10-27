@@ -86,14 +86,6 @@ if ($_POST) {
                                 </button>
                             </div>
                         </form>
-                        
-                        <div class="mt-4 text-center">
-                            <small class="text-muted">
-                                Demo Login:<br>
-                                Username: <strong>admin</strong> | Password: <strong>password</strong><br>
-                                Username: <strong>hr</strong> | Password: <strong>password</strong>
-                            </small>
-                        </div>
                     </div>
                 </div>
             </div>
